@@ -37,9 +37,9 @@ else
 fi
 
 echo "➤ Deploying MinIO Object Storage (The Vault)..."
-if [ -d "deploy/infrastructure" ]; then
-    oc apply -f deploy/infrastructure/minio-backend.yaml -n "$NAMESPACE"
-    oc apply -f deploy/infrastructure/s3ui-deployment.yaml -n "$NAMESPACE"
+if [ -d "deploy/infrastructure/minio" ]; then
+    oc apply -f deploy/infrastructure/minio/minio-backend.yaml -n "$NAMESPACE"
+    oc apply -f deploy/infrastructure/minio/s3ui-deployment.yaml -n "$NAMESPACE"
     echo "⏳ Waiting for MinIO to be ready..."
     oc wait --for=condition=available deployment/minio -n "$NAMESPACE" --timeout=300s || {
         echo "⚠️ MinIO deployment not ready after 5 minutes, continuing anyway..."
