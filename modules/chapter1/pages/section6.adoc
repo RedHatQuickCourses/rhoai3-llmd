@@ -93,4 +93,4 @@ Now that you have a fast, reliable, and cheap inference endpoint, you can stop b
 
 Thank you for completing **Industrializing Inference: Maximizing GPU ROI with llm-d**.
 
-If you have a suggestion for improvement, found a typo, or want to request a new module, please https://github.com/RedHatQuickCourses/rhoai3-llmd-deploy/issues[submit an issue in the course repository, window=blank].
+If you have a suggestion for improvement, found a typo, or want to request a new module, please https://github.com/RedHatQuickCourses/rhoai3-llmd/issues[submit an issue in the course repository, window=blank].
